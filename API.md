@@ -3,7 +3,7 @@
 new Contentpull(space, accesstoken, config)
 ```
 
-Creates a new instance of content-pull, which wraps around contentful.js
+Creates a new instance of contentpull, which wraps around contentful.js
 
 ## Parameters
 
