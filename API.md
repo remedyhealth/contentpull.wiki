@@ -30,13 +30,13 @@ Creates a new instance of contentpull, which wraps around contentful.js
 
 >```javascript
 // assuming you have already done `var puller = new Contentpull()`...
-puller.findEntriesByType('authors', {email: 'test@example.com'}, {order: 'sys.createdAt'}).then(function (authors) {
+puller.getEntriesByType('authors', {email: 'test@example.com'}, {order: 'sys.createdAt'}).then(function (authors) {
     // authors can now be accessed
     console.log(authors);
 });
 ```
 
-#### findEntriesByType(contentType, fields, otherParams)
+#### getEntriesByType(contentType, fields, otherParams)
 
 Looks for entries by content type.
 
@@ -44,7 +44,7 @@ Looks for entries by content type.
 * `fields` **(JSON)**: The fields to search by using key => value.
 * `otherParams` **(JSON)**: Any params that need to override for extra criteria.
 
-#### findEntryByType(contentType, fields, otherParams)
+#### getEntryByType(contentType, fields, otherParams)
 
 Looks for a specific entry by content type.
 
@@ -75,13 +75,6 @@ Returns a collection of assets.
 Returns a collection of entries.
 
 * `params` **(JSON)**: The params to pass to contentful.
-
-#### getEntriesByType(contentType [, params])
-
-Gets entries by a specified content type
-
-* `contentType` **(String)**: The content type to get.
-* `params` **(Object)**: Additional params to use.
 
 #### getEntry(params)
 
